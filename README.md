@@ -1,57 +1,58 @@
-![Banner](./banner.svg)
+<div align="center">
 
-<h1 align="center">Hi there, I'm Tushar Sharma 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Tushar Sharma — Full-Stack Developer" src="assets/header-dark.svg" width="900">
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=F7DF1E&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;WebRTC+%26+Real-Time+Apps;Flutter+%7C+Node.js+%7C+.NET;Content+Creator+%40+1MxTushar" alt="Typing SVG" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+  <img alt="About me, as a git log" src="assets/about-dark.svg" width="900">
+</picture>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tusharsharma70880&style=flat-square&color=blueviolet" alt="Profile views" />
-  <a href="https://instagram.com/1mxtushar"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="My stack" src="assets/stack-dark.svg" width="900">
+</picture>
 
-## 🚀 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img alt="By the numbers" src="assets/stats-dark.svg" width="900">
+</picture>
 
-- ⚡ Full-Stack Developer crafting **real-time experiences** with WebRTC & LiveKit
-- 🎥 Creating coding content as **@1MxTushar** — tutorials, tech vlogs & AI tools
-- 💬 Ask me about: WebRTC, Flutter, Node.js, Socket.io, .NET
-- 🌱 Always learning, always shipping
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img alt="Languages" src="assets/languages-dark.svg" width="900">
+</picture>
 
-## 🛠️ Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img alt="Contribution graph" src="assets/streak-dark.svg" width="900">
+</picture>
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+<a href="https://1mxtushar.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project0-light.svg"><img alt="1mxtushar.online" src="assets/project0-dark.svg" width="438"></picture></a>
+<a href="https://deals.1mxtushar.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project1-light.svg"><img alt="deals.1mxtushar.online" src="assets/project1-dark.svg" width="438"></picture></a>
 
-### Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+<a href="https://www.youtube.com/@1MxTushar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project2-light.svg"><img alt="1MxTushar on YouTube" src="assets/project2-dark.svg" width="438"></picture></a>
+<a href="https://1mxtushar.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project3-light.svg"><img alt="Lulu Live" src="assets/project3-dark.svg" width="438"></picture></a>
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge)
+<a href="https://www.instagram.com/1mxtushar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link0-light.svg"><img alt="Instagram" src="assets/link0-dark.svg" width="210"></picture></a>
+<a href="https://www.youtube.com/@1MxTushar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link1-light.svg"><img alt="YouTube" src="assets/link1-dark.svg" width="210"></picture></a>
+<a href="https://1mxtushar.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link2-light.svg"><img alt="Website" src="assets/link2-dark.svg" width="210"></picture></a>
+<a href="mailto:founder@1mxtushar.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link3-light.svg"><img alt="Email" src="assets/link3-dark.svg" width="210"></picture></a>
 
-### Real-Time & Streaming
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
-![LiveKit](https://img.shields.io/badge/LiveKit-00D5BE?style=for-the-badge)
-![Live Streaming](https://img.shields.io/badge/Live_Streaming-FF0000?style=for-the-badge)
-![Adaptive Streaming](https://img.shields.io/badge/Adaptive_Streaming-FF0000?style=for-the-badge)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img alt="git push origin main — everything up-to-date" src="assets/footer-dark.svg" width="900">
+</picture>
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<sub>Every card above is an animated SVG drawn by <a href="generate.py">generate.py</a> — squares that build, hold, clear and rebuild. Stats refresh daily via GitHub Actions.</sub>
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+</div>
